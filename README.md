@@ -1,3 +1,19 @@
+# Infinitely many pairs at distance two in the Ulam sequence
+
+## Original statement
+
+Are there infinitely many pairs $(x,x+2)$ whose two entries both occur in the Ulam sequence? The two entries may have other terms between them.
+
+## Source or original work
+
+Ulam’s question as recorded by Paul Erdős and Ronald L. Graham in Old and New Problems and Results in Combinatorial Number Theory (1980), printed page 53. Erdős Problems index no. 342.
+
+## Definitions and assumptions
+
+Let $(a_n)_{n\ge 1}$ be the Ulam sequence with $a_1=1$ and $a_2=2$. For each $n\ge 2$, let $a_{n+1}$ be the least integer greater than $a_n$ that has exactly one representation as $a_i+a_j$ with $1\le i<j\le n$. Each pair of distinct earlier terms is counted once.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
