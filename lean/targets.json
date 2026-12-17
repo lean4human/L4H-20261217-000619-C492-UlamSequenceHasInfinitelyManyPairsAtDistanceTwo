@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-000619-C492-UlamSequenceHasInfinitelyManyPairsAtDistanceTwo",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "32333b9a2012ae703e6a6b02ad322a2359fcd1ce8d5d4b4375415e49a971151d",
+      "source": {
+        "revision": "d3e73ca2a42c034d03806b9e25908b03a18b2f2e",
+        "path": "README.md",
+        "sha256": "c5135873c6dc9edb4ef60f4a59a6f171a7f4de200ffb86f86f3e146351acf157",
+        "authors": [
+          "Stanisław Ulam"
+        ],
+        "locator": "Printed page 53 (PDF page 49), paragraph beginning “Ulam has raised the following problem”, the question about infinitely many pairs at distance two.",
+        "prior_credit": "Stanisław Ulam posed this question. Paul Erdős and Ronald L. Graham recorded it in 1980. The Formal Conjectures Authors recorded a Lean statement of this subquestion."
+      },
+      "reading": {
+        "en": {
+          "statement": "Are there infinitely many pairs $(x,x+2)$ whose two entries both occur in the Ulam sequence? The two entries may have other terms between them.",
+          "title": "Infinitely many pairs at distance two in the Ulam sequence",
+          "value": "This target fixes the exact greedy rule and asks about every pair of sequence values at distance two. It gives a precise statement for a proof or disproof of Ulam’s first question."
+        },
+        "zh": {
+          "statement": "是否有无穷多对 $(x,x+2)$，使得两个数都出现在乌拉姆序列中？这两个数之间可以有其他项。",
+          "title": "乌拉姆序列中相差二的数对的无穷性",
+          "value": "这个目标固定了精确的贪心规则，并将相差二的所有项对纳入计数。它给出了可证明或否证的乌拉姆第一项提问。"
+        }
+      }
+    }
+  }
 }
